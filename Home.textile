@@ -1,0 +1,39 @@
+## **MODELLAZIONE DI UN'ASTA DEL LETTO**
+
+Ho iniziato la modellazione del componente costruendo un box, rendendolo trasparente per sovrapporlo all immagine di riferimento cosi da capire dove inserire gli elementi che lo caratterizzano.
+
+!https://github.com/giuseppeelia/labmod17_ex2/blob/master/img/tutorial/Cattura%20di%20schermata%20(43).png!
+
+Dopodiché per creare i buchi che caratterizzano l'asta ho inserito dei loop per creare dei quadrati, selezionati poi con il comando Polygon e estrusi all interno. In seguito ho attivato il turbosmooth e attivato l'impostazione smoothing group. Per le altre componenti ho seguito le stesse procedure.
+
+!https://github.com/giuseppeelia/labmod17_ex2/blob/master/img/tutorial/Cattura%20di%20schermata%20(44).png!
+
+
+## **MODELLAZIONE VITE N° 105330**
+
+Per iniziare ho scelto come forma iniziale una Helix impostando i valori dei due raggi(è importante mantenere gli stessi valori per entrambi) e dei due giri per conformare la forma dell'elica a quella dell'immagine di riferimento.
+
+!https://github.com/giuseppeelia/labmod17_ex2/blob/master/img/tutorial/Cattura%20di%20schermata%20(24).png!
+
+Poi ho estruso l'elica con i valori necessari.
+
+!https://github.com/giuseppeelia/labmod17_ex2/blob/master/img/tutorial/Cattura%20di%20schermata%20(25).png!
+
+In seguito ho creato,in cima e infondo all'elica, delle facce unendo due edge usando il comando bridge; poi ho selezionato con border i lati dell elica e ho usato il comando bridge per creare le facce mancanti.
+
+!https://github.com/giuseppeelia/labmod17_ex2/blob/master/img/tutorial/Cattura%20di%20schermata%20(26).png!
+!https://github.com/giuseppeelia/labmod17_ex2/blob/master/img/tutorial/Cattura%20di%20schermata%20(27).png!
+
+Ho selezionato le facce interessate e le ho estruse verso l' esterno attraverso il comando bevel.
+
+!https://github.com/giuseppeelia/labmod17_ex2/blob/master/img/tutorial/Cattura%20di%20schermata%20(28).png!
+
+Dopodiché ho allineato i bordi superiori e inferiori attraverso il comando Allign scegliendo l'asse Z.
+
+!https://github.com/giuseppeelia/labmod17_ex2/blob/master/img/tutorial/Cattura%20di%20schermata%20(50).png!
+
+Infine ho modellato la testa della vite partendo da un esagono, selezionando poi la faccia superiore con il comando Polygon e con il comando Inset ho creato il foro che lo caretterizza; in seguito ho selezionato gli edges del foro e ho applicato il crease a 1 per mantenere dritte le superfici. Infine ho applicatoo il turbosmooth con due iterazioni per verificare il risultato finale.
+
+!https://github.com/giuseppeelia/labmod17_ex2/blob/master/img/tutorial/Cattura%20di%20schermata%20(49).png!
+
+
